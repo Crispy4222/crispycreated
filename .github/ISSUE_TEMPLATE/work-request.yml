@@ -5,12 +5,13 @@ body:
   - type: markdown
     attributes:
       value: |
-        Tell CRISPYcreations what needs to ship. Do not include passwords, cookies, API keys, wallet access, or other secrets.
+        This request will be public. Use a public handle—not a private email—and never post passwords, cookies, API keys, wallet access, receipts, addresses, or account credentials. CRISPYcreations will confirm scope in this issue before work begins.
   - type: dropdown
     id: service
     attributes:
       label: Service
       options:
+        - Project Rescue First Pass — $15
         - One-Page Launch Site — $50 starter
         - Prototype Polish Sprint — $75 starter
         - Steam Case Cashout Sheet — $25 audit
@@ -22,7 +23,7 @@ body:
     attributes:
       label: What should be finished?
       description: Describe the usable result you want, not your private credentials.
-      placeholder: I need a one-page site for...
+      placeholder: I need help turning this scattered project into...
     validations:
       required: true
   - type: textarea
@@ -38,9 +39,9 @@ body:
   - type: input
     id: contact
     attributes:
-      label: Best contact
-      description: Email address or public handle where CRISPYcreations can reply.
-      placeholder: you@example.com
+      label: Public contact handle
+      description: A GitHub username or other public handle. Do not post a private email address.
+      placeholder: "@your-handle"
     validations:
       required: true
   - type: checkboxes
@@ -48,5 +49,5 @@ body:
     attributes:
       label: Buyer-safe boundary
       options:
-        - label: I will not post passwords, cookies, API keys, wallet access, or private account credentials.
+        - label: I understand this issue is public and will not post secrets, receipts, addresses, or private account information.
           required: true
