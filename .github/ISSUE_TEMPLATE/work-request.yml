@@ -1,0 +1,52 @@
+name: CRISPY Work Request
+description: Request a small paid sprint without sharing passwords, keys, or private account access.
+title: "[Work Request] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Tell CRISPYcreations what needs to ship. Do not include passwords, cookies, API keys, wallet access, or other secrets.
+  - type: dropdown
+    id: service
+    attributes:
+      label: Service
+      options:
+        - One-Page Launch Site — $50 starter
+        - Prototype Polish Sprint — $75 starter
+        - Steam Case Cashout Sheet — $25 audit
+        - Other small web sprint
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What should be finished?
+      description: Describe the usable result you want, not your private credentials.
+      placeholder: I need a one-page site for...
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: Public-safe materials
+      description: Paste public links or list the screenshots, copy, repo, or item names you can provide.
+  - type: input
+    id: deadline
+    attributes:
+      label: Desired deadline
+      placeholder: Example — Friday evening
+  - type: input
+    id: contact
+    attributes:
+      label: Best contact
+      description: Email address or public handle where CRISPYcreations can reply.
+      placeholder: you@example.com
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Buyer-safe boundary
+      options:
+        - label: I will not post passwords, cookies, API keys, wallet access, or private account credentials.
+          required: true
